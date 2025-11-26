@@ -1,5 +1,8 @@
--- ALL Credits to ARCEUS_444 [Pastebin]
--- I just made the desing lmao
+-- All credits to:
+-- ARCEUS_444 [Pastebin]
+-- ban_thid [Dev]  
+-- I just make ts desing lol
+
 local Players = game:GetService("Players")
 local player = Players.LocalPlayer
 local UIS = game:GetService("UserInputService")
